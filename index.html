@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>百人一首</title>
+    <link rel="stylesheet" href="./normalize.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<h1>百人一首</h1>
+<form id="form">
+    <label>
+    モード
+    <select id="mode">
+        <option value="upBottom">上の句から下の句を当てる</option>
+        <option value="bottomUp">下の句から上の句を当てる</option>
+    </select>
+    </label>
+
+    <br>
+
+    <label>
+    範囲<br>
+    <label><input type="checkbox" id="allRange">すべて</label><br>
+    <label><input type="checkbox" class="range" value="one">一字決まり</label><br>
+    <label><input type="checkbox" class="range" value="two">二字決まり</label><br>
+    <label><input type="checkbox" class="range" value="three">三字決まり</label><br>
+    <label><input type="checkbox" class="range" value="four">四字決まり</label><br>
+    <label><input type="checkbox" class="range" value="five">五字決まり</label><br>
+    <label><input type="checkbox" class="range"  value="six">六字決まり</label>
+    </label>
+
+    <br>
+        
+    <button type="submit">開始</button>
+</form>
+
+<div class="present">
+    <p id="presentText"></p>
+    <button class="nextButton" id="nextButton">次へ</button>
+</div>
+
+<div class="huda" id="quizHuda"></div>
+
+<div class="choice">
+    <div class="huda" id="huda1"></div>
+    <div class="huda" id="huda2"></div>
+    <div class="huda" id="huda3"></div>
+    <div class="huda" id="huda4"></div>
+</div>
+
+<br>
+
+<h2>結果</h2>
+<div class="result">
+
+</div>
+
+<script src="./script.js"></script>
+</body>
+</html>
