@@ -349,12 +349,9 @@ form.addEventListener("submit", async (e) => {
 
         let distractors = selected.filter(card => card !== target);
         if (distractors.length < 3) {
-            // この状態になるのは5字決まりのみ選択したときなので
-            // その場合だけ考えるとquizのlengthは2なので足りないのは2つ
-            // だから2つ外からランダムに持ってくる
             distractors = [...distractors, ...shuffle(
                 [...one, ...two, ...three, ...four, ...six]
-                ).slice(0, 2)
+                ).slice(0, 3 - distractors.length)
             ];
         }
 
