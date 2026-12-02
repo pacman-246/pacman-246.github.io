@@ -196,6 +196,7 @@ button:hover {
     text-align: center;
     width: min(90%, 700px);
 
+    font-size: clamp(1rem, 3vw, 1.5rem);
     font-weight: 600;
 }
 
@@ -235,7 +236,7 @@ button:hover {
     }
 
     #form {
-        width: 100%;
+        width: 95%;
         padding: 10px;
     }
 
