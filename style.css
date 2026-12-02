@@ -196,7 +196,7 @@ button:hover {
     text-align: center;
     width: min(90%, 700px);
 
-    font-size: clamp(1rem, 3vw, 1.5rem);
+    font-size: clamp(1.05rem, 5vw, 1.3rem);
     font-weight: 600;
 }
 
@@ -228,7 +228,6 @@ button:hover {
 
     body {
         padding: 5px;
-        background-attachment: scroll;
     }
 
     h1 {
@@ -260,11 +259,6 @@ button:hover {
 
         border-width: 5px;
         font-size: clamp(1.05rem, 5vw, 1.3rem);
-    }
-
-    #quizHuda {
-        width: min(42vw, 130px);
-        height: 190px;
     }
 
     button {
