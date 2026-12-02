@@ -23,7 +23,7 @@
 
     <br>
 
-    <label>
+    <div>
     範囲<br>
     <label><input type="checkbox" id="allRange">すべて</label><br>
     <label><input type="checkbox" class="range" value="one">一字決まり</label><br>
@@ -32,39 +32,44 @@
     <label><input type="checkbox" class="range" value="four">四字決まり</label><br>
     <label><input type="checkbox" class="range" value="five">五字決まり</label><br>
     <label><input type="checkbox" class="range"  value="six">六字決まり</label><br>
-    <label>
+    <div>
     <input type="checkbox" class="detailedRange" id="detailedRange" value="detailed">
     範囲指定
+
+    <br>
+
     <label>
         開始：
         <input type="number" id="start" min="1" max="100" value="1">
     </label>
 
+    <br>
+
     <label>
         終了：
         <input type="number" id="end" min="1" max="100" value="100">
     </label>
-    </label>
-    </label>
+    </div>
+    </div>
 
     <br>
         
     <button type="submit">開始</button>
 </form>
 
-<div class="present">
-    <p id="presentText"></p>
-    <button class="nextButton" id="nextButton">次へ</button>
-</div>
+    <div class="present">
+        <p id="presentText"></p>
+        <button class="nextButton" id="nextButton">次へ</button>
+    </div>
 
-<div class="huda" id="quizHuda"></div>
+    <div class="huda" id="quizHuda"></div>
 
-<div class="choice">
-    <div class="huda" id="huda1"></div>
-    <div class="huda" id="huda2"></div>
-    <div class="huda" id="huda3"></div>
-    <div class="huda" id="huda4"></div>
-</div>
+    <div class="choice">
+        <div class="huda" id="huda1"></div>
+        <div class="huda" id="huda2"></div>
+        <div class="huda" id="huda3"></div>
+        <div class="huda" id="huda4"></div>
+    </div>
 
 <br>
 
