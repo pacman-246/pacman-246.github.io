@@ -258,12 +258,12 @@ button:hover {
         padding: 5px;
 
         border-width: 5px;
-        font-size: clamp(0.85rem, 4vw, 1.1rem);
+        font-size: clamp(1.05rem, 5vw, 1.3rem);
     }
 
     #quizHuda {
         width: min(42vw, 130px);
-        height: 210px;
+        height: 190px;
     }
 
     button {
